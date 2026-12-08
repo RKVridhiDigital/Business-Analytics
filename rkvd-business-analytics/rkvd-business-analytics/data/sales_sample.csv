@@ -1,0 +1,7 @@
+date,order_id,product,units,revenue
+2026-01-05,ORD-1001,Starter,2,120
+2026-01-12,ORD-1002,Pro,1,180
+2026-02-03,ORD-1003,Starter,3,180
+2026-02-18,ORD-1004,Team,1,260
+2026-03-02,ORD-1005,Pro,2,360
+2026-03-15,ORD-1006,Team,1,260
